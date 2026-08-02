@@ -1,0 +1,13 @@
+{
+  "name": "library-management-system-ooa",
+  "version": "1.0.0",
+  "description": "Object-Oriented Analysis and architectural modelling of a Library Management System, with executable domain classes.",
+  "type": "module",
+  "main": "src/Library.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/demo.js"
+  },
+  "keywords": ["ooa", "uml", "software-design", "library-management", "class-diagram"],
+  "license": "MIT"
+}
